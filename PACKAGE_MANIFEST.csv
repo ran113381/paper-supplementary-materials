@@ -248,3 +248,8 @@ third_coder/scripts/J21_q7_primary.py,third_coder,public,"2026-10-18: wrapper / 
 third_coder/scripts/J23_q7_primary.py,third_coder,public,"2026-10-18: wrapper / second script (post-coding), as run"
 third_coder/scripts/J23_vs_J21_script.diff,third_coder,public,"2026-10-18: wrapper / second script (post-coding), as run"
 third_coder/scripts/J29_run_r1_r4.py,third_coder,public,"2026-10-18: wrapper / second script (post-coding), as run"
+third_coder/scripts/S2_comprehensive_sensitivity.py,third_coder,public,"2026-12-09: post-hoc comprehensive sensitivity analysis (fourth round), as run; see DEPARTURE_RECORD.md (f)"
+third_coder/logs/S2_comprehensive_sensitivity.log,third_coder,public,"2026-12-09: log of the post-hoc comprehensive sensitivity analysis"
+third_coder/outputs/S2_metrics_long.csv,third_coder,public,"2026-12-09: post-hoc comprehensive sensitivity analysis: all metrics, long format"
+third_coder/outputs/T2_changes.csv,third_coder,public,"2026-12-09: post-hoc comprehensive sensitivity analysis: the 41 passages with an unresolved label or a dissent and their label in every scenario"
+third_coder/outputs/Table5_R4.csv,third_coder,public,"2026-12-09: dictionary metrics in the lower part of Table 5 of the fourth-round manuscript, with the four post-hoc columns"

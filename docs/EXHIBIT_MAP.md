@@ -5,7 +5,9 @@ Synchronized 2026-10-19 with the third-round (R3) revision of the manuscript
 Evidence from Text-Mined MD&A Signals") — 15 tables and 14 figures.
 Every manuscript table is frozen to CSV under `output/tables/`; every
 manuscript figure is frozen, exactly as embedded in the revised manuscript,
-under `output/figures/manuscript_render/`.
+under `output/figures/manuscript_render/`. The two files of Table 5 were
+re-exported 2026-12-10 from the fourth-round (R4) revision; the cells of the
+other tables did not change in that revision.
 
 ## Tables (manuscript numbering of the R3 revision)
 
@@ -16,7 +18,7 @@ under `output/figures/manuscript_render/`.
 | Table 3 Classification of GenAI Dictionary Keywords | `output/tables/table_03_genai_dictionary_keyword_classification.csv` |
 | Table 4 Full-Sample LLM-Assisted Semantic Audit | `output/tables/table_04_full_sample_llm_semantic_audit.csv` |
 | Table 5 Human-Annotated Gold-Standard Validation | `output/tables/table_05_gold_standard_validation.csv` |
-| Table 5 (second table under the same caption: unresolved-passage bounds) | `output/tables/table_05b_gold_standard_unresolved_bounds.csv` |
+| Table 5 (second table under the same caption: dictionary metrics under the conditional and comprehensive analyses) | `output/tables/table_05b_gold_standard_unresolved_bounds.csv` |
 | Table 6 SOTA and Hybrid Benchmark Validation | `output/tables/table_06_sota_hybrid_benchmark.csv` |
 | Table 7 Descriptive Statistics of Key Variables | `output/tables/table_07_descriptive_statistics.csv` |
 | Table 8 The Correlation Matrix | `output/tables/table_08_correlation_matrix.csv` |

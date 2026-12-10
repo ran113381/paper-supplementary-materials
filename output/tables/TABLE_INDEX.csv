@@ -4,7 +4,7 @@ table_02_variable_definition_and_calculation.csv,Table 2. Variable Definition an
 table_03_genai_dictionary_keyword_classification.csv,Table 3. Classification of GenAI Dictionary Keywords Used for Text Mining
 table_04_full_sample_llm_semantic_audit.csv,Table 4. Full-Sample LLM-Assisted Semantic Audit
 table_05_gold_standard_validation.csv,Table 5. Human-Annotated Gold-Standard Validation of the Dictionary-Based Measure (main table)
-table_05b_gold_standard_unresolved_bounds.csv,Table 5. Human-Annotated Gold-Standard Validation of the Dictionary-Based Measure (second table under this caption: dictionary metrics with unresolved passages bounded)
+table_05b_gold_standard_unresolved_bounds.csv,Table 5. Human-Annotated Gold-Standard Validation of the Dictionary-Based Measure (second table under this caption: dictionary metrics under the conditional and comprehensive analyses)
 table_06_sota_hybrid_benchmark.csv,Table 6. SOTA and Hybrid Benchmark Validation of GenAI Disclosure Measures
 table_07_descriptive_statistics.csv,Table 7. Descriptive Statistics of Key Variables
 table_08_correlation_matrix.csv,Table 8. The Correlation Matrix

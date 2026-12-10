@@ -1,0 +1,85 @@
+=== RESULTS ===
+# POST-HOC analysis outside protocol v2.7, run at the request of the R4 reviewer (protocol 7.5 says concordant paragraphs do not enter sensitivity analyses); the comprehensive bounds remain conditional for concordant paragraphs never independently reviewed by the third coder.
+seed_file_sha256_ok=True seed=20261017 B=2000; pred_sha256_ok=True; final_labels sha12=4533fc1a863e ok
+CHECK gold_lean vs q7_new_gold_lean.log: lines=66 mismatching=0 -> PASS
+CHECK gold_U0 vs q7_new_gold_U0.log: lines=66 mismatching=0 -> PASS
+CHECK gold_U1 vs q7_new_gold_U1.log: lines=66 mismatching=0 -> PASS
+CHECK gold_flip_lean vs q7_new_gold_flip_lean.log: lines=66 mismatching=0 -> PASS
+CHECK primary report block contained in J23_q7_primary.log: lines=1 mismatching=0 -> PASS
+CHECK F1_boot lines (5 old columns, 80 cells... all) vs J23_q7_primary.log: lines=160 mismatching=0 -> PASS
+POSITIVE CONTROL (replication of J23 columns primary/lean/U0/U1/flip_lean): PASS=6 FAIL=0
+   plus: J23_q7_primary_copy.py stdout byte-identical to J23_q7_primary.log (done separately, 19347 bytes, 0 differing lines)
+
+Unresolved (7): GS_0065 GS_0071 GS_0502 GS_0504 GS_0554 GS_0555 GS_0578
+concordant_binary_opposite (7 paragraphs, deduplicated): GS_0013[hit,cal,0->1]; GS_0038[near-miss,noncal,0->1]; GS_0050[hit,cal,1->0]; GS_0258[hit,cal,0->1]; GS_0329[near-miss,noncal,0->1]; GS_0362[near-miss,cal,0->1]; GS_0487[near-miss,noncal,0->1]
+  by layer: {'hit': 3, 'near-miss': 4}; calibration=4 noncal=3
+concordant_U_lean1 (27 paragraphs): by layer {'near-miss': 27}; calibration=6 noncal=21
+  IDs: GS_0002 GS_0014 GS_0068 GS_0109 GS_0127 GS_0149 GS_0153 GS_0175 GS_0202 GS_0208 GS_0230 GS_0235 GS_0242 GS_0256 GS_0261 GS_0306 GS_0309 GS_0349 GS_0364 GS_0365 GS_0380 GS_0385 GS_0433 GS_0446 GS_0466 GS_0494 GS_0546
+total disputed paragraphs (7 unresolved + 7 binary + 27 U) = 41
+OVERLAP CHECK 1: calibration NM-0->1 paragraphs ['GS_0362'] are within E1 'labeled 1' list (['GS_0038', 'GS_0329', 'GS_0362', 'GS_0487']): True; E1_labeled_1 ∩ calibration = ['GS_0362']
+OVERLAP CHECK 2: calibration U paragraphs (6) ['GS_0002', 'GS_0153', 'GS_0175', 'GS_0202', 'GS_0365', 'GS_0494'] all within E1 labeled_U list (27): True; E1_labeled_U ∩ calibration = 6
+binary-opposite (7) and U (27) sets disjoint: True; calibration disagreement rows (10) = 10
+changed paragraphs per scenario (relative to scenario T1_lean): T2a changes 7 ids: GS_0013 GS_0038 GS_0050 GS_0258 GS_0329 GS_0362 GS_0487
+  T2b adds 27 more (cumulative 34)
+  T1_U0/U1/lean: only the 7 unresolved vary: GS_0065 GS_0071 GS_0502 GS_0504 GS_0554 GS_0555 GS_0578
+UNSEEN concordant paragraphs (not independently labeled by third coder; calibration 100 + E1 244 are seen): 163 by layer {'hit': 163} by role {'practice': 20, 'unused': 143}; gold TP=129 FP=34
+concordant hit-layer paragraphs: 233 (gold1=169, gold0=64); in calibration: 70; not in calibration: 163 (of which practice=20 shown with reference answers, unused=143)
+all concordant by layer: {'hit': 233, 'near-miss': 123, 'random': 121}; seen: near-miss/random 244 E1 (NM 123, RND 121) all independently labeled
+direction check over 328 (scheme,method,segment) cells: segments where P/R/F1 prefer opposite gold = 0 ; ties for precision = 282; violations of 'gold=pred is favorable' = 0
+Dictionary metrics identical across schemes S/G: True
+
+--- Dictionary, population (a) all600 (abstain=0), scheme S ---
+DICT T0_primary                 n=593 TP=213 FP=87 FN=0 TN=293 | P=0.7100 [0.6563,0.7584] R=1.0000 [0.9823,1.0000] F1=0.8304 CI[0.7925,0.8635]
+DICT T1_lean                    n=600 TP=213 FP=87 FN=7 TN=293 | P=0.7100 [0.6563,0.7584] R=0.9682 [0.9358,0.9845] F1=0.8192 CI[0.7823,0.8545]
+DICT T1_U0                      n=600 TP=213 FP=87 FN=0 TN=300 | P=0.7100 [0.6563,0.7584] R=1.0000 [0.9823,1.0000] F1=0.8304 CI[0.7924,0.8636]
+DICT T1_U1                      n=600 TP=213 FP=87 FN=7 TN=293 | P=0.7100 [0.6563,0.7584] R=0.9682 [0.9358,0.9845] F1=0.8192 CI[0.7843,0.8525]
+DICT T1_flip_lean(J23)          n=600 TP=214 FP=86 FN=8 TN=292 | P=0.7133 [0.6597,0.7616] R=0.9640 [0.9305,0.9816] F1=0.8199 CI[0.7829,0.8539]
+DICT T2a_lean_binary            n=600 TP=214 FP=86 FN=11 TN=289 | P=0.7133 [0.6597,0.7616] R=0.9511 [0.9146,0.9725] F1=0.8152 CI[0.7762,0.8512]
+DICT T2b_lean_binary_U          n=600 TP=214 FP=86 FN=38 TN=262 | P=0.7133 [0.6597,0.7616] R=0.8492 [0.7998,0.8881] F1=0.7754 CI[0.7355,0.8130]
+DICT T2_least_favorable_end     n=600 TP=212 FP=88 FN=38 TN=262 | P=0.7067 [0.6528,0.7553] R=0.8480 [0.7983,0.8872] F1=0.7709 CI[0.7319,0.8075]
+DICT T2_most_favorable_end      n=600 TP=215 FP=85 FN=0 TN=300 | P=0.7167 [0.6632,0.7647] R=1.0000 [0.9824,1.0000] F1=0.8350 CI[0.7992,0.8679]
+
+--- all methods, population (a), recall at T2 least favorable end (scheme S / scheme G) ---
+M S Dictionary T0_primary               n=593 TP=213 FP=87 FN=0 P=0.7100 R=1.0000 [0.9823,1.0000] F1=0.8304 CI[0.7925,0.8635]
+M S Dictionary T2_least_favorable_end   n=600 TP=212 FP=88 FN=38 P=0.7067 R=0.8480 [0.7983,0.8872] F1=0.7709 CI[0.7319,0.8075]
+M S Dictionary T2_most_favorable_end    n=600 TP=215 FP=85 FN=0 P=0.7167 R=1.0000 [0.9824,1.0000] F1=0.8350 CI[0.7992,0.8679]
+M S StrictLLM  T0_primary               n=593 TP=121 FP=0 FN=92 P=1.0000 R=0.5681 [0.5009,0.6328] F1=0.7246 CI[0.6687,0.7794]
+M S StrictLLM  T2_least_favorable_end   n=600 TP=120 FP=1 FN=132 P=0.9917 R=0.4762 [0.4153,0.5377] F1=0.6434 CI[0.5852,0.6978]
+M S StrictLLM  T2_most_favorable_end    n=600 TP=121 FP=0 FN=92 P=1.0000 R=0.5681 [0.5009,0.6328] F1=0.7246 CI[0.6688,0.7800]
+M S FinBERT    T0_primary               n=593 TP=150 FP=84 FN=63 P=0.6410 R=0.7042 [0.6398,0.7615] F1=0.6711 CI[0.6213,0.7215]
+M S FinBERT    T2_least_favorable_end   n=600 TP=149 FP=85 FN=86 P=0.6368 R=0.6340 [0.5708,0.6930] F1=0.6354 CI[0.5837,0.6843]
+M S FinBERT    T2_most_favorable_end    n=600 TP=167 FP=67 FN=63 P=0.7137 R=0.7261 [0.6651,0.7797] F1=0.7198 CI[0.6725,0.7660]
+M S Hybrid     T0_primary               n=593 TP=149 FP=1 FN=64 P=0.9933 R=0.6995 [0.6349,0.7571] F1=0.8209 CI[0.7784,0.8610]
+M S Hybrid     T2_least_favorable_end   n=600 TP=148 FP=2 FN=104 P=0.9867 R=0.5873 [0.5256,0.6463] F1=0.7363 CI[0.6870,0.7837]
+M S Hybrid     T2_most_favorable_end    n=600 TP=149 FP=1 FN=64 P=0.9933 R=0.6995 [0.6349,0.7571] F1=0.8209 CI[0.7788,0.8613]
+M G Dictionary T0_primary               n=593 TP=213 FP=87 FN=0 P=0.7100 R=1.0000 [0.9823,1.0000] F1=0.8304 CI[0.7941,0.8644]
+M G Dictionary T2_least_favorable_end   n=600 TP=212 FP=88 FN=38 P=0.7067 R=0.8480 [0.7983,0.8872] F1=0.7709 CI[0.7310,0.8084]
+M G Dictionary T2_most_favorable_end    n=600 TP=215 FP=85 FN=0 P=0.7167 R=1.0000 [0.9824,1.0000] F1=0.8350 CI[0.7969,0.8676]
+M G StrictLLM  T0_primary               n=593 TP=180 FP=1 FN=33 P=0.9945 R=0.8451 [0.7904,0.8875] F1=0.9137 CI[0.8828,0.9396]
+M G StrictLLM  T2_least_favorable_end   n=600 TP=179 FP=2 FN=73 P=0.9890 R=0.7103 [0.6515,0.7628] F1=0.8268 CI[0.7859,0.8635]
+M G StrictLLM  T2_most_favorable_end    n=600 TP=180 FP=1 FN=33 P=0.9945 R=0.8451 [0.7904,0.8875] F1=0.9137 CI[0.8825,0.9403]
+M G FinBERT    T0_primary               n=593 TP=150 FP=84 FN=63 P=0.6410 R=0.7042 [0.6398,0.7615] F1=0.6711 CI[0.6193,0.7237]
+M G FinBERT    T2_least_favorable_end   n=600 TP=149 FP=85 FN=86 P=0.6368 R=0.6340 [0.5708,0.6930] F1=0.6354 CI[0.5848,0.6828]
+M G FinBERT    T2_most_favorable_end    n=600 TP=167 FP=67 FN=63 P=0.7137 R=0.7261 [0.6651,0.7797] F1=0.7198 CI[0.6712,0.7646]
+M G Hybrid     T0_primary               n=593 TP=208 FP=2 FN=5 P=0.9905 R=0.9765 [0.9462,0.9899] F1=0.9835 CI[0.9709,0.9947]
+M G Hybrid     T2_least_favorable_end   n=600 TP=207 FP=3 FN=45 P=0.9857 R=0.8214 [0.7694,0.8638] F1=0.8961 CI[0.8663,0.9234]
+M G Hybrid     T2_most_favorable_end    n=600 TP=208 FP=2 FN=5 P=0.9905 R=0.9765 [0.9462,0.9899] F1=0.9835 CI[0.9698,0.9949]
+
+--- all methods, all scenarios, populations (a), scheme S and G: full table in S2_metrics_long.csv ---
+M S Dictionary T2a_lean_binary          n=600 TP=214 FP=86 FN=11 P=0.7133 R=0.9511 F1=0.8152
+M S StrictLLM  T2a_lean_binary          n=600 TP=120 FP=1 FN=105 P=0.9917 R=0.5333 F1=0.6936
+M S FinBERT    T2a_lean_binary          n=600 TP=151 FP=83 FN=74 P=0.6453 R=0.6711 F1=0.6580
+M S Hybrid     T2a_lean_binary          n=600 TP=148 FP=2 FN=77 P=0.9867 R=0.6578 F1=0.7893
+M S Dictionary T2b_lean_binary_U        n=600 TP=214 FP=86 FN=38 P=0.7133 R=0.8492 F1=0.7754
+M S StrictLLM  T2b_lean_binary_U        n=600 TP=120 FP=1 FN=132 P=0.9917 R=0.4762 F1=0.6434
+M S FinBERT    T2b_lean_binary_U        n=600 TP=166 FP=68 FN=86 P=0.7094 R=0.6587 F1=0.6831
+M S Hybrid     T2b_lean_binary_U        n=600 TP=148 FP=2 FN=104 P=0.9867 R=0.5873 F1=0.7363
+M G Dictionary T2a_lean_binary          n=600 TP=214 FP=86 FN=11 P=0.7133 R=0.9511 F1=0.8152
+M G StrictLLM  T2a_lean_binary          n=600 TP=179 FP=2 FN=46 P=0.9890 R=0.7956 F1=0.8818
+M G FinBERT    T2a_lean_binary          n=600 TP=151 FP=83 FN=74 P=0.6453 R=0.6711 F1=0.6580
+M G Hybrid     T2a_lean_binary          n=600 TP=207 FP=3 FN=18 P=0.9857 R=0.9200 F1=0.9517
+M G Dictionary T2b_lean_binary_U        n=600 TP=214 FP=86 FN=38 P=0.7133 R=0.8492 F1=0.7754
+M G StrictLLM  T2b_lean_binary_U        n=600 TP=179 FP=2 FN=73 P=0.9890 R=0.7103 F1=0.8268
+M G FinBERT    T2b_lean_binary_U        n=600 TP=166 FP=68 FN=86 P=0.7094 R=0.6587 F1=0.6831
+M G Hybrid     T2b_lean_binary_U        n=600 TP=207 FP=3 FN=45 P=0.9857 R=0.8214 F1=0.8961
+=== END RESULTS ===

@@ -10,5 +10,7 @@ Re-adjudicated by the third coder,123,122 disagreements; 1 passage marked unclea
 "Third coder’s qualification: Krippendorff’s α, unclear treated as missing","0.914 [0.822, 0.979]",100 concordant calibration passages; threshold 0.667; 6 of 100 marked unclear
 Resolved by the third coder,116,"Agrees with Coder 1 on 107, with Coder 2 on 8; 1 passage marked unclear by both"
 Unresolved (third coder: unclear),7,All non-matched near-miss passages; third coder’s lean: GenAI-related for all 7
+Third coder’s dissents on concordant passages (labels retained),34,"7 opposite binary labels (3 matched: 2 labeled GenAI-related and 1 non-GenAI-related by the third coder; 4 near-miss: all labeled GenAI-related; 4 of the 7 are calibration passages, which also enter the protocol’s flip variant) and 27 unclear labels (all near-miss; lean GenAI-related for all 27; 6 are calibration passages); varied in the comprehensive analysis"
+Concordant passages without an independent third-coder label,163,All matched: 20 practice passages and 143 never shown to the third coder; concordant labels retained in every column
 Final GenAI-related labels,213,Among the 593 resolved passages
 Final non-GenAI labels,380,Among the 593 resolved passages

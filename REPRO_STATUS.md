@@ -7,7 +7,8 @@ Date: `2026-07-17` (supersedes the 2026-07-15 and 2026-04-20 statements)
 - public package type: manuscript-supporting archive with code and validation evidence
 - frozen table layer: included — **synchronized 2026-10-19 to the R3
   manuscript's full set of 15 tables** (`output/tables/`, see
-  `docs/EXHIBIT_MAP.md`)
+  `docs/EXHIBIT_MAP.md`); the two files of Table 5 re-exported 2026-12-10
+  from the R4 manuscript
 - frozen figure layer: included — **all 14 figures as embedded in the revised
   manuscript** (`output/figures/manuscript_render/`, each verified
   byte-identical to the corresponding image part of the submitted `.docx`);
